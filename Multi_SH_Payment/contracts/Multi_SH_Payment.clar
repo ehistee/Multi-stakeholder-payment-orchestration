@@ -86,7 +86,6 @@
   (/ (* total-amount percentage) u100))
 
 ;; Public Functions
-
 ;; Create a new payment scheme
 (define-public (create-payment-scheme (name (string-ascii 50)))
   (if (and (is-contract-owner) (var-get contract-active))
