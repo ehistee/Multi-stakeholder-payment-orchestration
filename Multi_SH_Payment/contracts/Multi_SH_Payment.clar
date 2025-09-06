@@ -58,7 +58,6 @@
     claimed: bool,
     distribution-counter: uint
   })
-
 ;; Stakeholder balances for unclaimed payments
 (define-map stakeholder-balances
   { stakeholder: principal }
