@@ -145,7 +145,6 @@
           (ok true)))
       (if (is-none scheme-option) ERR-NOT-FOUND
         (if (is-none stakeholder-option) ERR-INVALID-STAKEHOLDER ERR-OWNER-ONLY)))))
-
 ;; Update stakeholder percentage
 (define-public (update-stakeholder-percentage (scheme-id uint) (stakeholder principal) (new-percentage uint))
   (let ((scheme-option (map-get? payment-schemes { scheme-id: scheme-id }))
