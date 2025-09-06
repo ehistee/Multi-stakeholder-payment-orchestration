@@ -236,7 +236,6 @@
               ERR-ZERO-AMOUNT))
           (if (is-none stakeholder-option) ERR-INVALID-STAKEHOLDER ERR-OWNER-ONLY)))
       ERR-NOT-FOUND)))
-
 ;; Claim distributed payment (for stakeholders)
 (define-public (claim-payment (payment-id uint))
   (let ((distribution-option (map-get? payment-distributions { payment-id: payment-id, stakeholder: tx-sender })))
