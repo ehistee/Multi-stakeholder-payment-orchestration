@@ -188,7 +188,6 @@
             (ok payment-id))
           ERR-SCHEME-INACTIVE))
       (if (is-none scheme-option) ERR-NOT-FOUND ERR-INVALID-AMOUNT))))
-
 ;; Distribute payment to all stakeholders in a scheme
 (define-public (distribute-payment (payment-id uint))
   (let ((payment-option (map-get? payment-history { payment-id: payment-id })))
