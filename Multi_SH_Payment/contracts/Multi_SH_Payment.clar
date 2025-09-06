@@ -40,7 +40,6 @@
     percentage: uint, 
     addition-counter: uint 
   })
-
 ;; Payment history: payment-id -> payment details
 (define-map payment-history
   { payment-id: uint }
