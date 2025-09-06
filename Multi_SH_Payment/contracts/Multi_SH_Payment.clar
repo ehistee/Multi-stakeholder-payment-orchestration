@@ -204,7 +204,6 @@
             (ok payment-id))
           ERR-OWNER-ONLY))
       ERR-NOT-FOUND)))
-
 ;; Calculate and set distribution for a specific stakeholder
 (define-public (set-stakeholder-distribution (payment-id uint) (stakeholder principal))
   (let ((payment-option (map-get? payment-history { payment-id: payment-id })))
