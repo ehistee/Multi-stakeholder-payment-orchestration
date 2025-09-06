@@ -167,7 +167,6 @@
           ERR-INVALID-PERCENTAGE))
       (if (is-none scheme-option) ERR-NOT-FOUND
         (if (is-none stakeholder-option) ERR-INVALID-STAKEHOLDER ERR-OWNER-ONLY)))))
-
 ;; Execute payment distribution
 (define-public (execute-payment (scheme-id uint) (amount uint))
   (let ((scheme-option (map-get? payment-schemes { scheme-id: scheme-id })))
