@@ -128,7 +128,6 @@
               ERR-ALREADY-EXISTS))
           ERR-INVALID-PERCENTAGE))
       (if (is-none scheme-option) ERR-NOT-FOUND ERR-OWNER-ONLY))))
-
 ;; Remove stakeholder from a payment scheme
 (define-public (remove-stakeholder (scheme-id uint) (stakeholder principal))
   (let ((scheme-option (map-get? payment-schemes { scheme-id: scheme-id }))
