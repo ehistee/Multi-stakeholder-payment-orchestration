@@ -103,7 +103,6 @@
           })
         (ok scheme-id)))
     ERR-OWNER-ONLY))
-
 ;; Add stakeholder to a payment scheme
 (define-public (add-stakeholder (scheme-id uint) (stakeholder principal) (percentage uint))
   (let ((scheme-option (map-get? payment-schemes { scheme-id: scheme-id })))
