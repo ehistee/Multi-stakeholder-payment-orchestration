@@ -50,7 +50,6 @@
     execution-counter: uint,
     status: (string-ascii 20)
   })
-
 ;; Individual payment distributions: {payment-id, stakeholder} -> amount
 (define-map payment-distributions
   { payment-id: uint, stakeholder: principal }
